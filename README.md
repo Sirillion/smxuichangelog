@@ -27,25 +27,6 @@ For the 3.x versions of the game. Download: [SMX 3.0](https://github.com/Sirilli
 ---
 
 
-## **v2.6.14.1**
-
-`Branch: Current Development - Released: UPCOMING`
-
-### CHANGES:
-
-### FIXES:
-
-### UPDATES:
-
-### WORK IN PROGRESS:
-- Currently modding: The Quest window.
-  - Next up: The Players window.
-    - Next up: The Creative window.
-
-
----
-
-
 ## **v2.6.14.0**
 
 `Branch: Current Development - Released: 20.04.2026`
