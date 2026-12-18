@@ -2,6 +2,31 @@
   <img src="https://imgur.com/pc8vJ12.jpg" width="1080" title="SMXui">
 </p>
 
+## **v3.5.16.558**
+
+`Branch: Stable Release - Released: 18.12.2026`
+
+For the 3.x versions of the game. Download: [SMX 3.0](https://github.com/Sirillion/SMX-3.0/releases)
+
+### CHANGES:
+- New Mouse Over Info Panels (experimental): the info for items, recipes and status effects now shows beside the mouse. Hold ALT (L3 on a controller) to lock a panel and use its buttons.
+- The info panels can be switched back to the middle of the screen in Gears, where you can also set the delay before they show.
+- Item info: every item shows its category, the actions are now diamonds, and mods and dye sit on the edges of the panel with room for mods that add more slots.
+- The craft count has a new number field with arrows.
+- The map fills the whole screen on every screen format and can be zoomed out further.
+- Temperature and clock stay at the screen sides on ultrawide screens.
+
+### FIXES:
+- Fixed an error on items without ammo in the item info panel.
+- Fixed the option rows in the power windows, which were placed outside the screen.
+
+### UPDATES:
+- Updated for 7 Days to Die V3.5 (b16).
+
+
+---
+
+
 ## **v2.6.14.1**
 
 `Branch: Current Development - Released: UPCOMING`
